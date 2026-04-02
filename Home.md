@@ -1,5 +1,3 @@
-# Home
-
 欢迎来到 **JSON Pro Tools** Wiki。
 
 这是一个基于 Vue 3 + Vite 构建的在线开发者工具站，当前聚焦 JSON 处理、格式转换、结构校验、Diff 比对和类型生成。
